@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url("photo.jpg");
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+overflow:hidden;
+}
+
+.container{
+background:rgba(0,0,0,0.3);
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+z-index:2;
+}
+
+h1{
+font-size:45px;
+animation:white 2s infinite alternate;
+}
+
+p{
+font-size:20px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#ff4081;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ffe6f0;
+}
+
+/* glowing title */
+@keyframes glow{
+from{ text-shadow:0 0 10px white;}
+to{ text-shadow:0 0 25px yellow;}
+}
+
+/* balloons */
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:50px;
+height:70px;
+background:red;
+border-radius:50%;
+animation:float 10s infinite;
+}
+
+.balloon:after{
+content:"";
+position:absolute;
+width:2px;
+height:60px;
+background:white;
+top:70px;
+left:24px;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+
+.balloon:nth-child(1){left:10%;background:#ff4d4d;animation-duration:8s;}
+.balloon:nth-child(2){left:25%;background:#ffd11a;animation-duration:10s;}
+.balloon:nth-child(3){left:40%;background:#66ff66;animation-duration:9s;}
+.balloon:nth-child(4){left:60%;background:#66ccff;animation-duration:11s;}
+.balloon:nth-child(5){left:80%;background:#ff66cc;animation-duration:7s;}
+
+</style>
+
+<script>
+function showMessage(){
+
+alert("Wishing you a day filled with happiness and a year filled with joy!! I don't know how but you are always special for me. Tane kyarek lage ke tari sathe koi nathi, pan yaad rakhje aa chakli tari jode j hase. I am always with you. Tu mari sauthi sari best friend chhe. So enjoy your special day. Happy Birthday! 🥳🤍🎂🎉");
+
+document.getElementById("song").play();
+
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- balloons -->
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+
+<audio id="song" autoplay loop>
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday Dear Pritiii 🎂</h1>
+
+<p>
+Dear Friend,<br>
+May your birthday be full of happiness, love and laughter 💖
+</p>
+
+<button onclick="showMessage()">Click Here</button>
+
+</div>
+
+</body>
+</html>
